@@ -11,4 +11,7 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://fraud-payments-detector.streamlit.app/](https://fraud-payments-detector.streamlit.app/)
 Committed artifacts under `outputs/` (when present) power the demo dashboard.
