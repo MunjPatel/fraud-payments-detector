@@ -1,0 +1,63 @@
+{
+  "project": "card-fraud-detector",
+  "version": "0.1.0",
+  "data": {
+    "n_train": 80000,
+    "n_test": 20000,
+    "train_fraud_pct": 0.206,
+    "test_fraud_pct": 0.265
+  },
+  "models": {
+    "rules_baseline": {
+      "model_name": "rules_baseline",
+      "roc_auc": 0.5817,
+      "pr_auc": 0.0069,
+      "precision_100": 0.06,
+      "precision_500": 0.02,
+      "recall_100": 0.1132,
+      "recall_500": 0.1887,
+      "recall_budget_1pct": 0.1509,
+      "recall_budget_5pct": 0.2264,
+      "optimal_threshold": 0.208,
+      "optimal_cost": 0.1306,
+      "baseline_fp_at_recall": 19947,
+      "model_fp_at_recall": 19947,
+      "fp_reduction_pct": 0.0,
+      "target_recall": 0.8
+    },
+    "lgbm": {
+      "model_name": "LightGBM",
+      "roc_auc": 0.8992,
+      "pr_auc": 0.3875,
+      "precision_100": 0.26,
+      "precision_500": 0.072,
+      "recall_100": 0.4906,
+      "recall_500": 0.6792,
+      "recall_budget_1pct": 0.566,
+      "recall_budget_5pct": 0.7547,
+      "optimal_threshold": 0.0199,
+      "optimal_cost": 0.06365,
+      "baseline_fp_at_recall": 19947,
+      "model_fp_at_recall": 19947,
+      "fp_reduction_pct": 0.0,
+      "target_recall": 0.8
+    },
+    "lr": {
+      "model_name": "LogisticRegression",
+      "roc_auc": 0.884,
+      "pr_auc": 0.0576,
+      "precision_100": 0.09,
+      "precision_500": 0.042,
+      "recall_100": 0.1698,
+      "recall_500": 0.3962,
+      "recall_budget_1pct": 0.3019,
+      "recall_budget_5pct": 0.5472,
+      "optimal_threshold": 0.9207,
+      "optimal_cost": 0.0997,
+      "baseline_fp_at_recall": 19947,
+      "model_fp_at_recall": 4652,
+      "fp_reduction_pct": 76.68,
+      "target_recall": 0.8
+    }
+  }
+}
